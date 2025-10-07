@@ -1,0 +1,49 @@
+*{
+    padding: 0%;
+    margin: 0%;
+}
+.information{
+    background-image: url("image.png");
+    display: flex;
+    width :  300px ; 
+    padding: 10px;
+    padding-left: 20px;
+    padding-top: 60px;
+    border : 2px solid black;
+    border-color: black;
+    margin: 6px;
+    height: 150px;
+    margin-top: 20px;
+    position: relative;
+    
+}
+h3{
+    margin-bottom: 10px;
+}
+p{
+    margin-bottom: 10px;
+}
+.right{
+    margin-left: 20px;
+    padding: 5%;
+  
+}
+#profilephoto{
+    width: 100px;
+    height: 100px;
+    /* border-radius: 50%; */
+}
+.information::after {
+    content: '';
+    /* Required for pseudo-elements */
+    position: absolute;
+    bottom: 0;
+    /* Aligns the line to the bottom of the .information container */
+    left: 0;
+    /* Starts the line from the left edge of the .information container */
+    width: 100%;
+    /* Makes the line span the full width of the .information container */
+    height: 4px;
+    background-color: #5d3fd3;
+    /* Your purple color */
+}
